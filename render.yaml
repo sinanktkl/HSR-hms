@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: hsr-hms-api
+    runtime: node
+    region: oregon
+    plan: free
+    buildCommand: cd server && npm install
+    startCommand: cd server && npm run dev
+    envVars:
+      - key: MONGODB_URI
+        scope: run
+        value: ${MONGODB_URI}
+      - key: JWT_SECRET
+        scope: run
+        value: ${JWT_SECRET}
+      - key: PORT
+        scope: run
+        value: 5000
+      - key: NODE_ENV
+        value: production
+
+  - type: static
+    name: hsr-hms-client
+    runtime: static
+    region: oregon
+    plan: free
+    buildCommand: cd client && npm install && npm run build
+    staticPublishPath: client/dist
+    routes:
+      - path: /api
+        destination: hsr-hms-api:5000

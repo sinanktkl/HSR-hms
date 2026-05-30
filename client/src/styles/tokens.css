@@ -1,0 +1,175 @@
+/*
+ * THEME TOKENS — single source of truth for all brand & UI colors.
+ * Each theme is a set of CSS variables applied via [data-theme="..."] on <html>.
+ * Semantic tokens (not raw hex) are consumed by Tailwind (see tailwind.config.js)
+ * and the component classes in index.css, so every theme "just works".
+ *
+ * To tweak a brand color, edit it here — nowhere else.
+ * To add a theme: copy a block, change the values, and register it in
+ * src/theme/themes.js.
+ */
+
+/* ============================================================
+ * 1. WARM HOSPITALITY  (light, editorial — DEFAULT)
+ *    Fraunces + Hanken Grotesk · cream paper · terracotta + sage
+ * ============================================================ */
+:root,
+[data-theme='warm'] {
+  --bg: #f7f3ec;
+  --surface: #fffdf8;
+  --subtle: #f0eae0;
+  --border: #e4dccd;
+
+  --text: #2a2622;
+  --text-soft: #5c5349;
+  --text-muted: #8a7f71;
+
+  --primary: #c45b36;
+  --primary-hover: #a94a29;
+  --primary-fg: #fff8f2;
+  --primary-soft: #f6e3d8;
+  --accent: #6b8e6b;
+
+  --success: #4f7a4f;  --success-bg: #e3eee2;
+  --danger:  #b5462f;  --danger-bg:  #f6e0da;
+  --warning: #9a6b1f;  --warning-bg: #f6ecd8;
+  --info:    #3f6e8c;  --info-bg:    #deeaf1;
+
+  --radius: 14px;
+  --radius-lg: 18px;
+  --shadow: 0 1px 2px rgba(42, 38, 34, 0.06), 0 10px 28px -14px rgba(42, 38, 34, 0.22);
+  --ring: rgba(196, 91, 54, 0.18);
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Hanken Grotesk', system-ui, sans-serif;
+  --font-mono: 'Hanken Grotesk', monospace;
+
+  --hero-from: #c45b36;
+  --hero-to: #6b3f2e;
+  --hero-fg: #fff8f2;
+
+  color-scheme: light;
+}
+
+/* ============================================================
+ * 2. ARCHITECTURAL BLUEPRINT  (light, technical)
+ *    Archivo + IBM Plex Sans/Mono · navy ink on paper · marigold
+ * ============================================================ */
+[data-theme='blueprint'] {
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --subtle: #edf0f4;
+  --border: #d3dae3;
+
+  --text: #16243b;
+  --text-soft: #3c4a5f;
+  --text-muted: #6b7689;
+
+  --primary: #1b3a6b;
+  --primary-hover: #142d54;
+  --primary-fg: #f4f7fb;
+  --primary-soft: #dce6f5;
+  --accent: #e8a317;
+
+  --success: #2e7d5b;  --success-bg: #dcefe7;
+  --danger:  #c0392b;  --danger-bg:  #f7e0dd;
+  --warning: #b07d12;  --warning-bg: #fbefd6;
+  --info:    #2f6fb0;  --info-bg:    #deebf7;
+
+  --radius: 6px;
+  --radius-lg: 8px;
+  --shadow: 0 1px 0 #d3dae3, 0 2px 6px rgba(22, 36, 59, 0.08);
+  --ring: rgba(27, 58, 107, 0.2);
+
+  --font-display: 'Archivo', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  --hero-from: #16243b;
+  --hero-to: #1b3a6b;
+  --hero-fg: #f4f7fb;
+
+  color-scheme: light;
+}
+
+/* ============================================================
+ * 3. CALM OPS CONSOLE  (dark, focused)
+ *    Bricolage Grotesque + Geist · deep slate · emerald accent
+ * ============================================================ */
+[data-theme='ops'] {
+  --bg: #0e1116;
+  --surface: #171b22;
+  --subtle: #1e242d;
+  --border: #2a323d;
+
+  --text: #e6eaf0;
+  --text-soft: #aeb7c2;
+  --text-muted: #7c8694;
+
+  --primary: #34d399;
+  --primary-hover: #2bbe89;
+  --primary-fg: #06201a;
+  --primary-soft: #12302666;
+  --accent: #34d399;
+
+  --success: #34d399;  --success-bg: #11271f;
+  --danger:  #f87171;  --danger-bg:  #2a1517;
+  --warning: #fbbf24;  --warning-bg: #2a2110;
+  --info:    #60a5fa;  --info-bg:    #11203a;
+
+  --radius: 12px;
+  --radius-lg: 16px;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 14px 36px -18px rgba(0, 0, 0, 0.75);
+  --ring: rgba(52, 211, 153, 0.25);
+
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Geist', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', monospace;
+
+  --hero-from: #34d399;
+  --hero-to: #0e1116;
+  --hero-fg: #06201a;
+
+  color-scheme: dark;
+}
+
+/* ============================================================
+ * 4. FRIENDLY CAMPUS  (soft, approachable)
+ *    Bricolage Grotesque + Plus Jakarta Sans · warm white · teal + coral
+ * ============================================================ */
+[data-theme='campus'] {
+  --bg: #fbf8f4;
+  --surface: #ffffff;
+  --subtle: #f3eee7;
+  --border: #ece4d9;
+
+  --text: #2b2622;
+  --text-soft: #5a524a;
+  --text-muted: #8b8178;
+
+  --primary: #0ea5a4;
+  --primary-hover: #0c8f8e;
+  --primary-fg: #ffffff;
+  --primary-soft: #d6f1f0;
+  --accent: #ff6b5e;
+
+  --success: #0e9f6e;  --success-bg: #d8f3e8;
+  --danger:  #ef5a4d;  --danger-bg:  #ffe4e0;
+  --warning: #d98b09;  --warning-bg: #fceed2;
+  --info:    #3b82f6;  --info-bg:    #deeafe;
+
+  --radius: 22px;
+  --radius-lg: 28px;
+  --shadow: 0 2px 4px rgba(43, 38, 34, 0.04), 0 14px 30px -12px rgba(14, 165, 164, 0.22);
+  --ring: rgba(14, 165, 164, 0.2);
+
+  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'Plus Jakarta Sans', monospace;
+
+  --hero-from: #0ea5a4;
+  --hero-to: #ff6b5e;
+  --hero-fg: #ffffff;
+
+  color-scheme: light;
+}
